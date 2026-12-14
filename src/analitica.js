@@ -103,5 +103,153 @@ function ventasPorCiudad(ventas, ciudad) {
 //iniciando el minireto 3
 
 // Calcula el total vendido utilizando reduce.
+function totalVendidoM(ventas) {
 
-module.exports = { valorVenta, totalVendido, unidadesVendidas, ventaMayor, ticketPromedio, normalizarCiudad, ventasPorCiudad };
+    return ventas.reduce((total, venta) => {
+        return total + valorVenta(venta);
+    }, 0);
+
+}
+
+// Calcula las unidades vendidas utilizando métodos.
+function unidadesVendidasM(ventas) {
+
+    return ventas
+        .map(venta => venta.cantidad)
+        .reduce((total, cantidad) => {
+            return total + cantidad;
+        }, 0);
+
+}
+
+// Calcula el total de una ciudad utilizando métodos.
+function ventasPorCiudadM(ventas, ciudad) {
+
+    const ciudadBuscada = normalizarCiudad(ciudad);
+
+    return ventas
+        .filter(venta => {
+            return normalizarCiudad(venta.ciudad) === ciudadBuscada;
+        })
+        .reduce((total, venta) => {
+            return total + valorVenta(venta);
+        }, 0);
+
+}
+
+
+
+// Agrupa el dinero vendido por cada ciudad.
+function totalPorCiudad(ventas) {
+
+    const totales = {};
+    const nombres = {};
+
+    for (const venta of ventas) {
+
+        const clave = normalizarCiudad(venta.ciudad);
+
+        if (totales[clave] === undefined) {
+            totales[clave] = 0;
+            nombres[clave] = venta.ciudad.trim();
+        }
+
+        totales[clave] += valorVenta(venta);
+    }
+
+    const resultado = {};
+
+    for (const entrada of Object.entries(totales)) {
+
+        const clave = entrada[0];
+        const total = entrada[1];
+
+        resultado[nombres[clave]] = total;
+    }
+
+    return resultado;
+}
+
+// Agrupa las unidades vendidas por producto.
+function unidadesPorProducto(ventas) {
+
+    const productos = {};
+
+    for (const venta of ventas) {
+
+        const producto = venta.producto;
+
+        if (productos[producto] === undefined) {
+            productos[producto] = 0;
+        }
+
+        productos[producto] += venta.cantidad;
+    }
+
+    return productos;
+}
+
+// Encuentra los productos que más dinero generaron.
+function topProductosPorValor(ventas, k) {
+
+    const totales = {};
+
+    // Acumulamos el dinero por producto.
+    for (const venta of ventas) {
+
+        const producto = venta.producto;
+
+        if (totales[producto] === undefined) {
+            totales[producto] = 0;
+        }
+
+        totales[producto] += valorVenta(venta);
+    }
+
+    // Convertimos el objeto en un arreglo.
+    const ranking = Object.entries(totales).map(entrada => {
+        return {
+            producto: entrada[0],
+            total: entrada[1]
+        };
+    });
+
+    // Creamos una copia para ordenar.
+    const copia = [...ranking];
+
+    // Ordenamos de mayor a menor.
+    copia.sort((a, b) => {
+        return b.total - a.total;
+    });
+
+    // Devolvemos los primeros k productos.
+    return copia.slice(0, k);
+}
+
+
+module.exports = {
+    valorVenta,
+    totalVendido,
+    unidadesVendidas,
+    ventaMayor,
+    ticketPromedio,
+    normalizarCiudad,
+    ventasPorCiudad,
+    totalVendidoM,
+    unidadesVendidasM,
+    ventasPorCiudadM,
+    totalPorCiudad,
+    unidadesPorProducto,
+    topProductosPorValor
+};
+
+
+
+
+  
+// MiniReto 4: devuelve una copia de los registros de una fecha.
+// Si no hay ventas ese día, el resultado es [].
+function ventasDelDia(ventas, fecha) {
+    return ventas.filter(venta => venta.fecha === fecha);
+}
+module.exports.ventasDelDia = ventasDelDia;
