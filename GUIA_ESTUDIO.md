@@ -1,6 +1,6 @@
 # Café Origen · Guía de estudio de los 12 MiniRetos
 
-Este repositorio es una copia de estudio asistida por IA del proyecto original [Café Origen](https://github.com/Ramael-L/Cafe-origen), en su revisión `d5ca191`. La portada de Algoritmia 2 menciona PSeInt, pero los enunciados detallados de los MiniRetos especifican archivos JavaScript y comandos Node.js. Se siguieron los enunciados detallados. La revisión de pares del reto 8 y una sustentación personal deben realizarse y registrarse por separado: no se simularon.
+Usa esta guía para recorrer la Semana 1 en el orden de los MiniRetos. La portada de Algoritmia 2 menciona PSeInt, pero los enunciados detallados piden archivos JavaScript y comandos de Node.js. Para la procedencia del código y el estado de la revisión de pares, consulta el [README](README.md#procedencia-y-evidencias).
 
 Desde la raíz del proyecto, comprueba `node --version`, ejecuta `node src/explorar.js`, `node src/verificar.js` y `node src/pruebas-dia3.js`. No se necesita instalar dependencias. En cada reto predice primero el resultado; luego ejecútalo y explica la diferencia.
 

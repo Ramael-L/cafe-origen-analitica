@@ -1,7 +1,7 @@
 # Auditoría de Café Origen — 30/11/2026
 
 ## Repositorio original
-Repositorio público: https://github.com/Ramael-L/Cafe-origen. **Se conservó en el mismo repositorio**, sin crear uno alternativo. Antes de los cambios del Día 3, la rama main contenía 13 archivos JavaScript, la bitácora, el README, el informe de rendimiento y la guía del código.
+Esta auditoría registró el contenido de [Café Origen](https://github.com/Ramael-L/Cafe-origen) antes de incorporar los cambios del Día 3. En ese momento, la rama `main` tenía 13 archivos JavaScript, la bitácora, el README, el informe de rendimiento y la guía del código.
 
 ## Semana 1: archivos y estado
 
@@ -42,7 +42,7 @@ El reporte v1.0 usa los recurrentes optimizados con Set. No ejecuta la función 
 
 - Revisión auténtica del informe por un compañero (MiniReto 8).
 - Velocidades garantizadas para todos los equipos: las mediciones varían.
-- Estado de los cambios locales todavía no subidos por el estudiante: GitHub solo muestra lo publicado.
+- Los cambios locales sin subir no se incluyen: la auditoría solo cubre lo publicado.
 - En Patitas Motor, el Día 2 está respaldado por el mapa de ejercicios y guía previa, no por el enunciado original íntegro.
 
 Esta auditoría es una fotografía del contenido **publicado**, no una certificación de la calificación del profesor.

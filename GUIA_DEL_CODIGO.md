@@ -1,6 +1,6 @@
 # Guía de estudio del código — Café Origen
 
-Esta guía explica **para qué sirve cada archivo JavaScript del repositorio y cómo funcionan sus partes importantes**. Está redactada para alguien que está aprendiendo JavaScript desde cero. Describe **el código que actualmente existe** en los MiniRetos 1 a 8 (versión v0.2); no inventa funciones de los MiniRetos 9 a 12 que todavía no están implementadas.
+Aquí puedes seguir el código de los MiniRetos 1 a 8 (v0.2) desde los archivos hasta sus funciones. Para los ejercicios 9 a 12, continúa con la [guía del Día 3](GUIA_DIA3.md).
 
 > **Cómo estudiar:** abre en VS Code el archivo indicado; lee la explicación de esta guía y busca cada línea en el código. Después ejecuta su comando desde la carpeta raíz de `Cafe-origen`.
 

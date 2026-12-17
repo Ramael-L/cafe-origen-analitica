@@ -1,4 +1,4 @@
-# Café Origen — Analítica de ventas · i.a
+# Café Origen · Semana 1: analítica de ventas
 
 Proyecto desarrollado en JavaScript con Node.js para analizar registros de ventas de Café Origen y estudiar el rendimiento de distintos algoritmos.
 
@@ -84,4 +84,6 @@ Para estudiar el código, consulta [README_DIA3.md](README_DIA3.md) y [GUIA_DIA3
 
 [Estudia los 12 MiniRetos](GUIA_ESTUDIO.md) por objetivo, archivo, pasos, pruebas y preguntas de sustentación.
 
-Copia de estudio asistida por IA basada en [el proyecto original](https://github.com/Ramael-L/Cafe-origen), que no se modifica. La reconstrucción local organiza el código existente en un commit nuevo por MiniReto; no recrea autoría ni fechas históricas. La revisión de pares no está certificada.
+## Procedencia y evidencias
+
+Esta versión se preparó con apoyo de IA a partir del [proyecto original Café Origen](https://github.com/Ramael-L/Cafe-origen/tree/d5ca191). Los commits por MiniReto documentan esta organización posterior, no las fechas ni la autoría del trabajo original. La revisión de pares del MiniReto 8 queda pendiente de registrar.

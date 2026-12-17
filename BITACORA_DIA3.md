@@ -1,4 +1,4 @@
-# Bitácora — MiniRetos 9 a 12 (versión I.A. de apoyo)
+# Bitácora técnica · MiniRetos 9 a 12
 
 ## MiniReto 9. Las seis fases de resolución
 
