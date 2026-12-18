@@ -237,4 +237,4 @@ Tiempo del reporte: 329.17 ms
 Verificación: OK (sin NaN, sin undefined, sin ciudades repetidas)
 ```
 
-El reporte v1.0 no invoca funciones cuadráticas sobre las ventas. Sí ordena productos para el ranking (complejidad O(p log p) sobre número de tipos de producto). Se conserva también el análisis de espacio y la tabla de funciones nuevas en `RENDIMIENTO.md`.
+El reporte v1.0 no invoca funciones cuadráticas sobre las ventas. Sí ordena productos para el ranking (complejidad O(p log p) sobre número de tipos de producto). Se conserva también el análisis de espacio y la tabla de funciones nuevas en `RENDIMIENTO.md`este trabajo fue de locos.
