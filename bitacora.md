@@ -510,16 +510,12 @@ TABLA PARA EL INFORME:
 
 ## Semana 1 — Día 3 (MiniRetos 9–12)
 
-Se terminaron las optimizaciones de clientes recurrentes con Set y Map, el catálogo de combos y frecuencias, la ventana deslizante, los dos punteros y la integración del reporte v1.0. Para conservar intactos los registros de los dos primeros días, las **seis fases del método de resolución, los ejemplos, las trazas y los casos borde** se documentan en [BITACORA_DIA3.md](BITACORA_DIA3.md).
+Las trazas y los casos borde del Día 3 están en los MiniRetos 9–12 de esta bitácora. Las mediciones se documentan en el [informe de rendimiento](RENDIMIENTO.md).
 
-Las mediciones y su interpretación se encuentran en [RENDIMIENTO_DIA3.md](RENDIMIENTO_DIA3.md). La revisión de un compañero debe corresponder a una observación real; no se fabrica una revisión ni un historial de commits anteriores.
-
-### Ajustes de auditoría de los Días 1 y 4
+### Ajustes de exploración y reporte
 
 Se agregó a `src/explorar.js` la impresión del último registro, que solicitaba el MiniReto 1. Se incorporó `ventasDelDia(ventas, fecha)` en `src/analitica.js` y el reporte lo reutiliza, de modo que un día sin ventas devuelve una lista vacía y un ticket promedio cero, sin `NaN`. Estas correcciones son aditivas: no cambian los datos de prueba ni sustituyen los ejercicios previos.
 
-
-# Bitácora técnica · MiniRetos 9 a 12
 
 ## MiniReto 9. Las seis fases de resolución
 
@@ -530,7 +526,7 @@ Se agregó a `src/explorar.js` la impresión del último registro, que solicitab
 5. **Implementar:** `clientesRecurrentesSet`, `comprasPorCliente`, `clientesRecurrentesMap`.
 6. **Probar:** 12 ventas originales y 5.000 generadas, comparar los tres resultados con `sort`; comparar Set y Map en 100.000; medir 1.000, 10.000, 100.000.
 
-**Tiempo y memoria:** versiones optimizadas O(n) esperado en tiempo y O(c) en memoria; el recorrido original es cuadrático o peor por el `includes` interno. Cada medición varía según el computador; resultados actuales: ver `RENDIMIENTO_DIA3.md`.
+**Tiempo y memoria:** versiones optimizadas O(n) esperado en tiempo y O(c) en memoria; el recorrido original es cuadrático o peor por el `includes` interno. Cada medición varía según el computador; consulta el [informe de rendimiento](RENDIMIENTO.md) para ver las mediciones.
 
 ## MiniReto 10. Complementos y frecuencias
 
@@ -558,4 +554,4 @@ Se agregó a `src/explorar.js` la impresión del último registro, que solicitab
 
 Reporte conserva el resumen, ciudades, unidades y top 3 del Día 1; añade resumen por fecha, recurrentes, estrella, combo, cupón y semana. Se admite `node src/reporte.js 100000`. La serie de 30 días pertenece a otro conjunto de entrada (no se infiere de las ventas aleatorias).
 
-**Pendiente de validación académica:** el enunciado del MiniReto 8 solicita una observación auténtica de un compañero. No se han fabricado esa revisión ni el historial de commits uno por MiniReto.
+**Pendiente del MiniReto 8:** registrar la observación de un compañero sobre el informe.

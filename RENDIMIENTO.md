@@ -145,9 +145,9 @@ Las pruebas y mediciones se pueden reproducir desde la raíz del repositorio:
 | mejorSemana | O(n) | O(1) | Añade el nuevo día y quita el anterior. |
 | parMasCercano | O(p log p) | O(p) | Ordena una copia y usa dos punteros. |
 
-Donde n = ventas o días, c = clientes distintos, p = productos, k = días por ventana; accesos Map/Set en tiempo O(1) **promedio**. El reporte final **no ejecuta la búsqueda cuadrática** de clientes recurrentes. Las mediciones de las versiones v0.1 y v1.0 en 10.000 y 100.000 ventas están en [RENDIMIENTO_DIA3.md](RENDIMIENTO_DIA3.md), porque los tiempos reales dependen del equipo. Que el reporte v1.0 añada más análisis no significa necesariamente que el tiempo total sea inferior al de v0.1.
+Donde n = ventas o días, c = clientes distintos, p = productos, k = días por ventana; accesos Map/Set en tiempo O(1) **promedio**. El reporte final **no ejecuta la búsqueda cuadrática** de clientes recurrentes. Las mediciones de las versiones v0.1 y v1.0 en 10.000 y 100.000 ventas se muestran más abajo, en la sección del MiniReto 12. Los tiempos dependen del equipo. Que el reporte v1.0 añada más análisis no significa necesariamente que el tiempo total sea inferior al de v0.1.
 
-# Evidencia de rendimiento — Café Origen v1.0 (Día 3)
+## Evidencia de rendimiento · Café Origen v1.0
 
 **Fecha de prueba:** 30 de noviembre de 2026. Las siguientes cifras son mediciones **reales en un entorno Node.js de pruebas** con el formato de entradas y exportaciones del repositorio GitHub, no tiempos inventados. Cada ejecución genera arreglos nuevos aleatorios: las cifras cambiarán con el equipo y la corrida. Las pruebas del código publicado en GitHub deben repetirse después de la publicación.
 
@@ -237,4 +237,4 @@ Tiempo del reporte: 329.17 ms
 Verificación: OK (sin NaN, sin undefined, sin ciudades repetidas)
 ```
 
-El reporte v1.0 no invoca funciones cuadráticas sobre las ventas. Sí ordena productos para el ranking (complejidad O(p log p) sobre número de tipos de producto). Se conserva también el análisis de espacio y la tabla de funciones nuevas en `RENDIMIENTO.md`este trabajo fue de locos.
+El reporte v1.0 no invoca funciones cuadráticas sobre las ventas. Sí ordena productos para el ranking (complejidad O(p log p) sobre número de tipos de producto).
